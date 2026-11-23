@@ -1,30 +1,43 @@
-# HUB_SH
+# Safe House Demo
 
-Unity 项目，包含 Hub 场景和 P3D (safehouse) 场景，并使用 XR Interaction Toolkit 与 OpenXR。
+**Walk through a VR home and make it your own. Point at a chair, sofa, or other supported object to try a different model in place.**
 
-## 开发环境
+Unity · Windows x64 PC VR · Meta Quest Link / OpenXR
 
-- **Unity 编辑器：2022.3.38f1**（revision：`c5d5a7410213`）
-- Universal Render Pipeline（URP）：14.0.11
-- XR Interaction Toolkit：2.6.3
-- OpenXR Plugin：1.13.1
+[Download the Windows demo](https://github.com/painfulmoments/SafeHouse_demo/releases/tag/v0.1.0) · [Play guide](docs/PLAY_EN.md) · [中文主页](README.zh-CN.md) · [中文试玩指南](docs/PLAY_ZH.md)
 
-Unity 版本以 `ProjectSettings/ProjectVersion.txt` 为准，依赖以 `Packages/manifest.json` 与 `Packages/packages-lock.json` 为准。
+![The Safe House living room, with a sofa, fireplace, and coffee table](docs/images/safe-house-preview.jpg)
 
-## 打开项目
+*Frame from a previously recorded Safe House demonstration.*
 
-1. 安装 Unity Hub，并安装 **Unity 2022.3.38f1**。
-2. 如需构建 Android / Quest 应用，安装该版本对应的 Android Build Support（包括 SDK、NDK 和 OpenJDK）。
-3. 克隆本仓库，在 Unity Hub 中添加包含 `Assets`、`Packages`、`ProjectSettings` 的项目根目录。
-4. 使用对应版本编辑器打开，等待依赖解析和资源导入。首次导入可能需要较长时间。
-5. 打开 `Assets/Phoenix3D/P3D_Wallpaper_Carpet_and_CurtainFabric_Materials_Pack/Scenes/P3D_Wallpaper_Carpet_and_CurtainFabric_Materials_Pack.unity`。
+## Play
 
-Build Settings 中已启用 Hub 和 P3D 场景。外部 DriftBottle 应用的启动配置请参阅 [LaunchDriftBottleApp_SETUP.md](https://github.com/maimaimai084/HUB_SH/blob/main/LaunchDriftBottleApp_SETUP.md)。
+The demo opens directly in the **Safe House** scene. It targets a Windows PC with Meta Horizon Link and a connected Quest 3 with two Touch controllers. Allow **2 GB** for the ZIP and extraction. Access to this private repository is required to download it.
 
-## 仓库内容
+| Release attachment | Purpose |
+| --- | --- |
+| [SafeHouse-Windows-x64-v0.1.0.zip](https://github.com/painfulmoments/SafeHouse_demo/releases/download/v0.1.0/SafeHouse-Windows-x64-v0.1.0.zip) | Required. Contains the executable and its runtime files. |
+| [SHA256SUMS.txt](https://github.com/painfulmoments/SafeHouse_demo/releases/download/v0.1.0/SHA256SUMS.txt) | Optional. Use it to verify the downloaded ZIP. |
 
-保留 Unity 源资源、对应 `.meta` 文件、包配置和项目设置。`Library`、`Temp`、`Logs`、IDE 生成文件、个人设置及构建产物由 `.gitignore` 排除，打开项目时会按需重新生成。
+1. Download the named Windows ZIP from the **Assets** section of the release. GitHub's **Source code** archives contain the Unity project.
+2. Extract the complete ZIP. Keep `SafeHouse.exe`, `SafeHouse_Data`, and the accompanying libraries together.
+3. Open **Meta Horizon Link** on the PC and set it as the active OpenXR runtime. Enter **Quest Link** in the headset and wake both controllers.
+4. On the PC, double-click **`SafeHouse.exe`** in the extracted folder. Move toward the furniture and try the controls below.
 
-`Assets/Recordings/` 和 `Assets/Recordings.zip` 是未被项目资源引用的录屏输出，仅保留在本地，不随源码上传。
+See the [full play guide](docs/PLAY_EN.md) for device setup and troubleshooting.
 
-项目包含第三方资源包；使用或分发相关资源时请遵守各自的许可条款。
+| Input | Action |
+| --- | --- |
+| Left thumbstick | Move |
+| Right thumbstick | Turn |
+| Right controller ray | Point at a supported object to highlight it |
+| Right grip | Raise or lower the highlighted object |
+| Right trigger | Cycle models while the object is raised |
+
+## Source and validation
+
+This repo contains the [original HUB_SH project snapshot](https://github.com/maimaimai084/HUB_SH/tree/8e1821bae6c21f352d270e561fe0a25554257ea5) and the demo documentation. The source project records **Unity 2022.3.38f1** (`c5d5a7410213`). The release was produced in a separate build copy with **Unity 2022.3.62f2**. [Build versions and checks](docs/BUILD_AND_VALIDATION.md).
+
+To inspect the source scene, clone the repository, add its root in Unity Hub, allow the package import to finish, and open the P3D scene under `Assets/Phoenix3D/P3D_Wallpaper_Carpet_and_CurtainFabric_Materials_Pack/Scenes/`. Download the release ZIP to try the packaged player on a PC without Unity Editor.
+
+The Windows player built successfully and entered Safe House during a desktop startup check. A complete headset playthrough remains pending. Third-party assets retain their original terms and notices. [Build and validation](docs/BUILD_AND_VALIDATION.md).
