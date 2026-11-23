@@ -1,0 +1,65 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unreferenced Unity Recorder outputs (kept locally)
+/Assets/Recordings/
+/Assets/Recordings.meta
+/Assets/Recordings.zip
+/Assets/Recordings.zip.meta
+
+# IDE generated files
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.pdb
+*.mdb
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Local credentials, signing keys and databases
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+credentials.json
+service-account*.json
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Build outputs, logs and OS files
+*.apk
+*.aab
+*.app
+*.log
+sysinfo.txt
+.DS_Store
+Thumbs.db
+desktop.ini
