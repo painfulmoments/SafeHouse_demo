@@ -4,7 +4,6 @@
 
 ## 需要准备
 
-- 此私有 GitHub 仓库的访问权限。
 - 能运行 Meta Horizon Link 的 Windows x64 电脑。
 - 一台已连接的 Quest 3 和两只 Touch 手柄。程序在电脑端使用 OpenXR。
 - 完整解压的试玩文件夹。头显通过 Quest Link 进入电脑端场景。

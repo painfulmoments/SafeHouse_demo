@@ -12,7 +12,7 @@ Unity · Windows x64 PC VR · Meta Quest Link／OpenXR
 
 ## 试玩
 
-试玩版启动后直接进入 **Safe House** 场景。目标设备为支持 Meta Horizon Link 的 Windows 电脑、Quest 3 和两只 Touch 手柄。为下载和解压预留 **2 GB** 空间。下载需要此私有仓库的访问权限。
+试玩版启动后直接进入 **Safe House** 场景。目标设备为支持 Meta Horizon Link 的 Windows 电脑、Quest 3 和两只 Touch 手柄。为下载和解压预留 **2 GB** 空间。可从 GitHub 公开发行页下载 ZIP。
 
 | Release 附件 | 用途 |
 | --- | --- |

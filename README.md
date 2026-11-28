@@ -12,7 +12,7 @@ Unity · Windows x64 PC VR · Meta Quest Link / OpenXR
 
 ## Play
 
-The demo opens directly in the **Safe House** scene. It targets a Windows PC with Meta Horizon Link and a connected Quest 3 with two Touch controllers. Allow **2 GB** for the ZIP and extraction. Access to this private repository is required to download it.
+The demo opens directly in the **Safe House** scene. It targets a Windows PC with Meta Horizon Link and a connected Quest 3 with two Touch controllers. Allow **2 GB** for the ZIP and extraction. The ZIP is available from the public GitHub release.
 
 | Release attachment | Purpose |
 | --- | --- |

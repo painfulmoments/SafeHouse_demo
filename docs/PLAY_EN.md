@@ -4,7 +4,6 @@
 
 ## What you need
 
-- Access to the private GitHub repository.
 - A Windows x64 PC that can run Meta Horizon Link.
 - A connected Quest 3 and both Touch controllers. The demo uses OpenXR on the PC.
 - The complete extracted player folder. The headset runs the PC experience through Quest Link.
